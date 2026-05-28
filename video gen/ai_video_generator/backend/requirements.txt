@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+
+# Diffusers + AnimateDiff
+# NOTE: install CUDA PyTorch separately (see README) to avoid CPU-only torch wheels.
+diffusers==0.31.0
+transformers==4.47.1
+accelerate==1.1.1
+safetensors==0.4.5
+huggingface_hub==0.26.5
+
+# Common deps
+Pillow==10.4.0
+einops==0.8.0
+numpy==2.1.3

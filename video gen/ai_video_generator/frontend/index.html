@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Video Generator (AnimateDiff)</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>AI Video Generator</h1>
+    <p class="subtitle">Generates 6 × 5s clips and stitches into a 30s MP4.</p>
+
+    <label class="label" for="prompt">Prompt</label>
+    <textarea id="prompt" rows="6" placeholder="Describe the video..."></textarea>
+
+    <div class="row">
+      <div class="col">
+        <label class="label" for="style">Style</label>
+        <select id="style">
+          <option value="cinematic">cinematic</option>
+          <option value="anime">anime</option>
+          <option value="realistic">realistic</option>
+        </select>
+      </div>
+      <div class="col">
+        <label class="label">&nbsp;</label>
+        <button id="generateBtn">Generate Video</button>
+      </div>
+    </div>
+
+    <section class="status">
+      <div class="statusRow">
+        <div id="progressText">Idle.</div>
+        <div id="progressPct"></div>
+      </div>
+      <div class="bar">
+        <div id="barFill" class="barFill" style="width:0%"></div>
+      </div>
+    </section>
+
+    <section class="downloads">
+      <a id="downloadLink" class="hidden" href="#" download>Download final.mp4</a>
+      <a id="downloadLatest" class="muted" href="/download">Download latest /outputs/final.mp4</a>
+    </section>
+
+    <section class="notes">
+      <p><b>Tip:</b> First run downloads models and can take a while.</p>
+    </section>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
